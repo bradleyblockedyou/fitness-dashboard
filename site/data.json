@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-28T07:51:33.040Z",
+ "generatedAt": "2026-11-28T17:33:48.943Z",
  "source": "live",
  "athlete": {
   "name": "Bradley",
@@ -15,9 +15,9 @@
   "fullRecoveryHours": 6
  },
  "fitness": {
-  "vo2max": 40,
-  "runningLevel": 67.2,
-  "thresholdPaceSecPerKm": 350,
+  "vo2max": 37,
+  "runningLevel": 66.7,
+  "thresholdPaceSecPerKm": 353,
   "predictions": {
    "k5": 1677,
    "k10": 3556,
@@ -3147,6 +3147,16 @@
    "rhr": null,
    "corosHrv": null,
    "status": "Decreasing"
+  },
+  {
+   "date": "2026-11-28",
+   "baseFitness": 43,
+   "loadImpact": 11,
+   "intensityTrend": 0.25,
+   "trainingLoad": 39,
+   "rhr": 70,
+   "corosHrv": null,
+   "status": "Decreasing"
   }
  ],
  "oura": [
@@ -4061,6 +4071,16 @@
   }
  ],
  "activities": [
+  {
+   "labelId": "482079653213798401",
+   "date": "2026-11-28",
+   "name": "Santa Ana Run",
+   "sportType": 100,
+   "km": 2.88,
+   "sec": 1489,
+   "avgHr": 141,
+   "trainingLoad": 39
+  },
   {
    "labelId": "481832158422401424",
    "date": "2026-11-17",
