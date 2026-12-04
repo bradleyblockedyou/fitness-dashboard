@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T04:19:12.153Z",
+ "generatedAt": "2026-12-04T14:52:46.188Z",
  "source": "live",
  "athlete": {
   "name": "Bradley",
@@ -3205,6 +3205,16 @@
    "intensityTrend": 0.37,
    "trainingLoad": 15,
    "rhr": 73,
+   "corosHrv": null,
+   "status": "Decreasing"
+  },
+  {
+   "date": "2026-12-04",
+   "baseFitness": 39,
+   "loadImpact": 13,
+   "intensityTrend": 0.33,
+   "trainingLoad": 0,
+   "rhr": null,
    "corosHrv": null,
    "status": "Decreasing"
   }
