@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T22:53:43.853Z",
+ "generatedAt": "2026-12-08T10:56:54.305Z",
  "source": "live",
  "athlete": {
   "name": "Bradley",
@@ -3234,15 +3234,25 @@
    "loadImpact": 16,
    "intensityTrend": 0.41,
    "trainingLoad": 12,
-   "rhr": null,
+   "rhr": 66,
    "corosHrv": null,
    "status": "Decreasing"
   },
   {
    "date": "2026-12-07",
    "baseFitness": 38,
-   "loadImpact": 14,
-   "intensityTrend": 0.36,
+   "loadImpact": 16,
+   "intensityTrend": 0.42,
+   "trainingLoad": 11,
+   "rhr": 84,
+   "corosHrv": null,
+   "status": "Decreasing"
+  },
+  {
+   "date": "2026-12-08",
+   "baseFitness": 37,
+   "loadImpact": 13,
+   "intensityTrend": 0.35,
    "trainingLoad": 0,
    "rhr": null,
    "corosHrv": null,
@@ -4161,6 +4171,16 @@
   }
  ],
  "activities": [
+  {
+   "labelId": "482297038956953803",
+   "date": "2026-12-07",
+   "name": "Indoor Run",
+   "sportType": 101,
+   "km": 1.61,
+   "sec": 852,
+   "avgHr": 125,
+   "trainingLoad": 11
+  },
   {
    "labelId": "482273201083154633",
    "date": "2026-12-06",
