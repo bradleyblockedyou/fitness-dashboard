@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T23:34:44.087Z",
+ "generatedAt": "2026-12-09T11:26:21.817Z",
  "source": "live",
  "athlete": {
   "name": "Bradley",
@@ -15,9 +15,9 @@
   "fullRecoveryHours": 6
  },
  "fitness": {
-  "vo2max": 37,
-  "runningLevel": 66.5,
-  "thresholdPaceSecPerKm": 355,
+  "vo2max": 38,
+  "runningLevel": 67.9,
+  "thresholdPaceSecPerKm": 342,
   "predictions": {
    "k5": 1677,
    "k10": 3556,
@@ -1645,7 +1645,7 @@
    "rhr": 59,
    "corosSleepScore": 80,
    "corosSleepMin": 457,
-   "trainingLoad": 182,
+   "trainingLoad": 183,
    "corosHrv": 32
   },
   {
@@ -1663,8 +1663,8 @@
   {
    "date": "2026-07-04",
    "baseFitness": 78,
-   "loadImpact": 104,
-   "intensityTrend": 1.33,
+   "loadImpact": 105,
+   "intensityTrend": 1.34,
    "status": "Optimized",
    "rhr": 54,
    "corosSleepScore": 48,
@@ -1991,9 +1991,9 @@
   {
    "date": "2026-08-04",
    "baseFitness": 66,
-   "loadImpact": 33,
-   "intensityTrend": 0.5,
-   "trainingLoad": 103,
+   "loadImpact": 34,
+   "intensityTrend": 0.51,
+   "trainingLoad": 105,
    "rhr": 61,
    "corosHrv": 33,
    "status": "Performance"
@@ -2023,7 +2023,7 @@
    "baseFitness": 64,
    "loadImpact": 36,
    "intensityTrend": 0.56,
-   "trainingLoad": 103,
+   "trainingLoad": 102,
    "rhr": 61,
    "corosHrv": 29,
    "status": "Performance"
@@ -2091,8 +2091,8 @@
   {
    "date": "2026-08-14",
    "baseFitness": 54,
-   "loadImpact": 12,
-   "intensityTrend": 0.22,
+   "loadImpact": 13,
+   "intensityTrend": 0.24,
    "trainingLoad": 0,
    "rhr": 57,
    "corosHrv": 31,
@@ -2123,7 +2123,7 @@
    "baseFitness": 53,
    "loadImpact": 23,
    "intensityTrend": 0.43,
-   "trainingLoad": 51,
+   "trainingLoad": 50,
    "rhr": 66,
    "corosHrv": 26,
    "status": "Decreasing"
@@ -2143,7 +2143,7 @@
    "baseFitness": 52,
    "loadImpact": 24,
    "intensityTrend": 0.46,
-   "trainingLoad": 46,
+   "trainingLoad": 45,
    "rhr": 68,
    "corosHrv": null,
    "status": "Decreasing"
@@ -2221,8 +2221,8 @@
   {
    "date": "2026-08-27",
    "baseFitness": 43,
-   "loadImpact": 8,
-   "intensityTrend": 0.18,
+   "loadImpact": 7,
+   "intensityTrend": 0.16,
    "trainingLoad": 0,
    "rhr": null,
    "corosHrv": null,
@@ -2253,7 +2253,7 @@
    "baseFitness": 42,
    "loadImpact": 15,
    "intensityTrend": 0.35,
-   "trainingLoad": 25,
+   "trainingLoad": 24,
    "rhr": 58,
    "corosHrv": 24,
    "status": "Decreasing"
@@ -2293,7 +2293,7 @@
    "baseFitness": 40,
    "loadImpact": 17,
    "intensityTrend": 0.42,
-   "trainingLoad": 55,
+   "trainingLoad": 61,
    "rhr": null,
    "corosHrv": null,
    "status": "Decreasing"
@@ -2301,8 +2301,8 @@
   {
    "date": "2026-09-04",
    "baseFitness": 39,
-   "loadImpact": 14,
-   "intensityTrend": 0.35,
+   "loadImpact": 15,
+   "intensityTrend": 0.38,
    "trainingLoad": 0,
    "rhr": null,
    "corosHrv": null,
@@ -2310,9 +2310,9 @@
   },
   {
    "date": "2026-09-05",
-   "baseFitness": 38,
+   "baseFitness": 39,
    "loadImpact": 16,
-   "intensityTrend": 0.42,
+   "intensityTrend": 0.41,
    "trainingLoad": 24,
    "rhr": null,
    "corosHrv": null,
@@ -2321,9 +2321,9 @@
   {
    "date": "2026-09-06",
    "baseFitness": 40,
-   "loadImpact": 26,
-   "intensityTrend": 0.65,
-   "trainingLoad": 92,
+   "loadImpact": 27,
+   "intensityTrend": 0.67,
+   "trainingLoad": 90,
    "rhr": null,
    "corosHrv": null,
    "status": "Performance"
@@ -2343,7 +2343,7 @@
    "baseFitness": 40,
    "loadImpact": 26,
    "intensityTrend": 0.65,
-   "trainingLoad": 44,
+   "trainingLoad": 42,
    "rhr": null,
    "corosHrv": null,
    "status": "Performance"
@@ -2360,10 +2360,10 @@
   },
   {
    "date": "2026-09-10",
-   "baseFitness": 40,
-   "loadImpact": 29,
-   "intensityTrend": 0.72,
-   "trainingLoad": 56,
+   "baseFitness": 39,
+   "loadImpact": 28,
+   "intensityTrend": 0.71,
+   "trainingLoad": 54,
    "rhr": null,
    "corosHrv": null,
    "status": "Performance"
@@ -2371,8 +2371,8 @@
   {
    "date": "2026-09-11",
    "baseFitness": 39,
-   "loadImpact": 25,
-   "intensityTrend": 0.64,
+   "loadImpact": 24,
+   "intensityTrend": 0.61,
    "trainingLoad": 0,
    "rhr": null,
    "corosHrv": null,
@@ -2381,9 +2381,9 @@
   {
    "date": "2026-09-12",
    "baseFitness": 41,
-   "loadImpact": 39,
-   "intensityTrend": 0.95,
-   "trainingLoad": 128,
+   "loadImpact": 38,
+   "intensityTrend": 0.92,
+   "trainingLoad": 124,
    "rhr": 60,
    "corosHrv": null,
    "status": "Maintaining"
@@ -2391,9 +2391,9 @@
   {
    "date": "2026-09-13",
    "baseFitness": 42,
-   "loadImpact": 50,
-   "intensityTrend": 1.19,
-   "trainingLoad": 111,
+   "loadImpact": 48,
+   "intensityTrend": 1.13,
+   "trainingLoad": 108,
    "rhr": 68,
    "corosHrv": null,
    "status": "Optimized"
@@ -2401,9 +2401,9 @@
   {
    "date": "2026-09-14",
    "baseFitness": 43,
-   "loadImpact": 52,
-   "intensityTrend": 1.2,
-   "trainingLoad": 69,
+   "loadImpact": 51,
+   "intensityTrend": 1.18,
+   "trainingLoad": 66,
    "rhr": 85,
    "corosHrv": null,
    "status": "Optimized"
@@ -2411,9 +2411,9 @@
   {
    "date": "2026-09-15",
    "baseFitness": 44,
-   "loadImpact": 59,
-   "intensityTrend": 1.34,
-   "trainingLoad": 96,
+   "loadImpact": 57,
+   "intensityTrend": 1.29,
+   "trainingLoad": 93,
    "rhr": 83,
    "corosHrv": null,
    "status": "Optimized"
@@ -2421,8 +2421,8 @@
   {
    "date": "2026-09-16",
    "baseFitness": 43,
-   "loadImpact": 50,
-   "intensityTrend": 1.15,
+   "loadImpact": 49,
+   "intensityTrend": 1.12,
    "trainingLoad": 0,
    "rhr": null,
    "corosHrv": null,
@@ -2431,8 +2431,8 @@
   {
    "date": "2026-09-17",
    "baseFitness": 42,
-   "loadImpact": 43,
-   "intensityTrend": 1.02,
+   "loadImpact": 42,
+   "intensityTrend": 1,
    "trainingLoad": 0,
    "rhr": 88,
    "corosHrv": null,
@@ -2441,9 +2441,9 @@
   {
    "date": "2026-09-18",
    "baseFitness": 43,
-   "loadImpact": 50,
-   "intensityTrend": 1.15,
-   "trainingLoad": 91,
+   "loadImpact": 48,
+   "intensityTrend": 1.11,
+   "trainingLoad": 87,
    "rhr": 71,
    "corosHrv": null,
    "status": "Optimized"
@@ -2451,28 +2451,28 @@
   {
    "date": "2026-09-19",
    "baseFitness": 44,
-   "loadImpact": 56,
-   "intensityTrend": 1.27,
-   "trainingLoad": 90,
+   "loadImpact": 54,
+   "intensityTrend": 1.22,
+   "trainingLoad": 87,
    "rhr": null,
    "corosHrv": null,
    "status": "Optimized"
   },
   {
    "date": "2026-09-20",
-   "baseFitness": 47,
-   "loadImpact": 69,
-   "intensityTrend": 1.46,
-   "trainingLoad": 150,
+   "baseFitness": 46,
+   "loadImpact": 67,
+   "intensityTrend": 1.45,
+   "trainingLoad": 146,
    "rhr": null,
    "corosHrv": null,
    "status": "Optimized"
   },
   {
    "date": "2026-09-21",
-   "baseFitness": 46,
-   "loadImpact": 59,
-   "intensityTrend": 1.28,
+   "baseFitness": 45,
+   "loadImpact": 57,
+   "intensityTrend": 1.26,
    "trainingLoad": 0,
    "rhr": null,
    "corosHrv": null,
@@ -2480,9 +2480,9 @@
   },
   {
    "date": "2026-09-22",
-   "baseFitness": 47,
-   "loadImpact": 64,
-   "intensityTrend": 1.36,
+   "baseFitness": 46,
+   "loadImpact": 62,
+   "intensityTrend": 1.34,
    "trainingLoad": 92,
    "rhr": 56,
    "corosHrv": null,
@@ -2490,10 +2490,10 @@
   },
   {
    "date": "2026-09-23",
-   "baseFitness": 48,
-   "loadImpact": 66,
-   "intensityTrend": 1.37,
-   "trainingLoad": 80,
+   "baseFitness": 47,
+   "loadImpact": 65,
+   "intensityTrend": 1.38,
+   "trainingLoad": 79,
    "rhr": 57,
    "corosHrv": 35,
    "status": "Optimized"
@@ -2501,8 +2501,8 @@
   {
    "date": "2026-09-24",
    "baseFitness": 48,
-   "loadImpact": 68,
-   "intensityTrend": 1.41,
+   "loadImpact": 67,
+   "intensityTrend": 1.39,
    "trainingLoad": 82,
    "rhr": 65,
    "corosHrv": null,
@@ -2511,8 +2511,8 @@
   {
    "date": "2026-09-25",
    "baseFitness": 47,
-   "loadImpact": 59,
-   "intensityTrend": 1.25,
+   "loadImpact": 58,
+   "intensityTrend": 1.23,
    "trainingLoad": 0,
    "rhr": null,
    "corosHrv": null,
@@ -2520,20 +2520,20 @@
   },
   {
    "date": "2026-09-26",
-   "baseFitness": 51,
-   "loadImpact": 77,
-   "intensityTrend": 1.5,
-   "trainingLoad": 186,
+   "baseFitness": 50,
+   "loadImpact": 76,
+   "intensityTrend": 1.52,
+   "trainingLoad": 184,
    "rhr": 60,
    "corosHrv": null,
    "status": "Excessive"
   },
   {
    "date": "2026-09-27",
-   "baseFitness": 53,
-   "loadImpact": 85,
-   "intensityTrend": 1.6,
-   "trainingLoad": 135,
+   "baseFitness": 52,
+   "loadImpact": 84,
+   "intensityTrend": 1.61,
+   "trainingLoad": 132,
    "rhr": 48,
    "corosHrv": 35,
    "status": "Excessive"
@@ -2541,8 +2541,8 @@
   {
    "date": "2026-09-28",
    "baseFitness": 51,
-   "loadImpact": 73,
-   "intensityTrend": 1.43,
+   "loadImpact": 72,
+   "intensityTrend": 1.41,
    "trainingLoad": 0,
    "rhr": 54,
    "corosHrv": 37,
@@ -2550,10 +2550,10 @@
   },
   {
    "date": "2026-09-29",
-   "baseFitness": 55,
-   "loadImpact": 89,
-   "intensityTrend": 1.61,
-   "trainingLoad": 187,
+   "baseFitness": 54,
+   "loadImpact": 88,
+   "intensityTrend": 1.62,
+   "trainingLoad": 186,
    "rhr": 62,
    "corosHrv": 26,
    "status": "Excessive"
@@ -2561,8 +2561,8 @@
   {
    "date": "2026-09-30",
    "baseFitness": 53,
-   "loadImpact": 77,
-   "intensityTrend": 1.45,
+   "loadImpact": 75,
+   "intensityTrend": 1.41,
    "trainingLoad": 0,
    "rhr": 57,
    "corosHrv": 40,
@@ -2570,10 +2570,10 @@
   },
   {
    "date": "2026-10-01",
-   "baseFitness": 56,
-   "loadImpact": 87,
-   "intensityTrend": 1.55,
-   "trainingLoad": 148,
+   "baseFitness": 55,
+   "loadImpact": 86,
+   "intensityTrend": 1.56,
+   "trainingLoad": 147,
    "rhr": null,
    "corosHrv": null,
    "status": "Excessive"
@@ -2581,8 +2581,8 @@
   {
    "date": "2026-10-02",
    "baseFitness": 54,
-   "loadImpact": 74,
-   "intensityTrend": 1.37,
+   "loadImpact": 73,
+   "intensityTrend": 1.35,
    "trainingLoad": 0,
    "rhr": null,
    "corosHrv": null,
@@ -2591,8 +2591,8 @@
   {
    "date": "2026-10-03",
    "baseFitness": 54,
-   "loadImpact": 72,
-   "intensityTrend": 1.33,
+   "loadImpact": 71,
+   "intensityTrend": 1.31,
    "trainingLoad": 57,
    "rhr": null,
    "corosHrv": null,
@@ -2601,17 +2601,17 @@
   {
    "date": "2026-10-04",
    "baseFitness": 57,
-   "loadImpact": 86,
-   "intensityTrend": 1.5,
+   "loadImpact": 85,
+   "intensityTrend": 1.49,
    "trainingLoad": 171,
    "rhr": null,
    "corosHrv": null,
-   "status": "Excessive"
+   "status": "Optimized"
   },
   {
    "date": "2026-10-05",
-   "baseFitness": 56,
-   "loadImpact": 74,
+   "baseFitness": 55,
+   "loadImpact": 73,
    "intensityTrend": 1.32,
    "trainingLoad": 0,
    "rhr": null,
@@ -2631,8 +2631,8 @@
   {
    "date": "2026-10-07",
    "baseFitness": 54,
-   "loadImpact": 60,
-   "intensityTrend": 1.11,
+   "loadImpact": 59,
+   "intensityTrend": 1.09,
    "trainingLoad": 0,
    "rhr": null,
    "corosHrv": null,
@@ -2640,9 +2640,9 @@
   },
   {
    "date": "2026-10-08",
-   "baseFitness": 53,
+   "baseFitness": 52,
    "loadImpact": 51,
-   "intensityTrend": 0.96,
+   "intensityTrend": 0.98,
    "trainingLoad": 0,
    "rhr": null,
    "corosHrv": null,
@@ -2651,8 +2651,8 @@
   {
    "date": "2026-10-09",
    "baseFitness": 53,
-   "loadImpact": 54,
-   "intensityTrend": 1.01,
+   "loadImpact": 53,
+   "intensityTrend": 1,
    "trainingLoad": 69,
    "rhr": null,
    "corosHrv": null,
@@ -2660,9 +2660,9 @@
   },
   {
    "date": "2026-10-10",
-   "baseFitness": 53,
+   "baseFitness": 52,
    "loadImpact": 51,
-   "intensityTrend": 0.96,
+   "intensityTrend": 0.98,
    "trainingLoad": 34,
    "rhr": 58,
    "corosHrv": null,
@@ -2671,8 +2671,8 @@
   {
    "date": "2026-10-11",
    "baseFitness": 59,
-   "loadImpact": 121,
-   "intensityTrend": 2.04,
+   "loadImpact": 120,
+   "intensityTrend": 2.02,
    "trainingLoad": 539,
    "rhr": null,
    "corosHrv": null,
@@ -2680,9 +2680,9 @@
   },
   {
    "date": "2026-10-12",
-   "baseFitness": 58,
+   "baseFitness": 57,
    "loadImpact": 103,
-   "intensityTrend": 1.77,
+   "intensityTrend": 1.8,
    "trainingLoad": 0,
    "rhr": null,
    "corosHrv": null,
@@ -2691,8 +2691,8 @@
   {
    "date": "2026-10-13",
    "baseFitness": 56,
-   "loadImpact": 89,
-   "intensityTrend": 1.58,
+   "loadImpact": 88,
+   "intensityTrend": 1.57,
    "trainingLoad": 0,
    "rhr": null,
    "corosHrv": null,
@@ -2710,9 +2710,9 @@
   },
   {
    "date": "2026-10-15",
-   "baseFitness": 58,
+   "baseFitness": 57,
    "loadImpact": 89,
-   "intensityTrend": 1.53,
+   "intensityTrend": 1.56,
    "trainingLoad": 55,
    "rhr": 61,
    "corosHrv": null,
@@ -2760,9 +2760,9 @@
   },
   {
    "date": "2026-10-20",
-   "baseFitness": 59,
+   "baseFitness": 58,
    "loadImpact": 76,
-   "intensityTrend": 1.28,
+   "intensityTrend": 1.31,
    "trainingLoad": 72,
    "rhr": null,
    "corosHrv": null,
@@ -2770,9 +2770,9 @@
   },
   {
    "date": "2026-10-21",
-   "baseFitness": 63,
-   "loadImpact": 97,
-   "intensityTrend": 1.53,
+   "baseFitness": 62,
+   "loadImpact": 96,
+   "intensityTrend": 1.54,
    "trainingLoad": 221,
    "rhr": null,
    "corosHrv": null,
@@ -2803,16 +2803,16 @@
    "baseFitness": 63,
    "loadImpact": 86,
    "intensityTrend": 1.36,
-   "trainingLoad": 99,
+   "trainingLoad": 98,
    "rhr": null,
    "corosHrv": null,
    "status": "Optimized"
   },
   {
    "date": "2026-10-25",
-   "baseFitness": 64,
+   "baseFitness": 63,
    "loadImpact": 87,
-   "intensityTrend": 1.35,
+   "intensityTrend": 1.38,
    "trainingLoad": 92,
    "rhr": null,
    "corosHrv": null,
@@ -2833,15 +2833,15 @@
    "baseFitness": 63,
    "loadImpact": 80,
    "intensityTrend": 1.26,
-   "trainingLoad": 111,
+   "trainingLoad": 109,
    "rhr": 60,
    "corosHrv": null,
    "status": "Optimized"
   },
   {
    "date": "2026-10-28",
-   "baseFitness": 63,
-   "loadImpact": 74,
+   "baseFitness": 62,
+   "loadImpact": 73,
    "intensityTrend": 1.17,
    "trainingLoad": 37,
    "rhr": 66,
@@ -2873,7 +2873,7 @@
    "baseFitness": 64,
    "loadImpact": 83,
    "intensityTrend": 1.29,
-   "trainingLoad": 190,
+   "trainingLoad": 189,
    "rhr": 47,
    "corosHrv": null,
    "status": "Optimized"
@@ -2890,9 +2890,9 @@
   },
   {
    "date": "2026-11-02",
-   "baseFitness": 64,
+   "baseFitness": 63,
    "loadImpact": 74,
-   "intensityTrend": 1.14,
+   "intensityTrend": 1.17,
    "trainingLoad": 91,
    "rhr": null,
    "corosHrv": null,
@@ -2900,8 +2900,8 @@
   },
   {
    "date": "2026-11-03",
-   "baseFitness": 63,
-   "loadImpact": 67,
+   "baseFitness": 62,
+   "loadImpact": 66,
    "intensityTrend": 1.06,
    "trainingLoad": 22,
    "rhr": 67,
@@ -2933,7 +2933,7 @@
    "baseFitness": 62,
    "loadImpact": 64,
    "intensityTrend": 1.03,
-   "trainingLoad": 84,
+   "trainingLoad": 83,
    "rhr": 43,
    "corosHrv": null,
    "status": "Optimized"
@@ -2943,7 +2943,7 @@
    "baseFitness": 63,
    "loadImpact": 67,
    "intensityTrend": 1.06,
-   "trainingLoad": 83,
+   "trainingLoad": 82,
    "rhr": 58,
    "corosHrv": null,
    "status": "Optimized"
@@ -2961,8 +2961,8 @@
   {
    "date": "2026-11-09",
    "baseFitness": 64,
-   "loadImpact": 70,
-   "intensityTrend": 1.09,
+   "loadImpact": 69,
+   "intensityTrend": 1.07,
    "trainingLoad": 0,
    "rhr": null,
    "corosHrv": null,
@@ -2971,8 +2971,8 @@
   {
    "date": "2026-11-10",
    "baseFitness": 62,
-   "loadImpact": 60,
-   "intensityTrend": 0.96,
+   "loadImpact": 59,
+   "intensityTrend": 0.95,
    "trainingLoad": 0,
    "rhr": null,
    "corosHrv": null,
@@ -3001,8 +3001,8 @@
   {
    "date": "2026-11-13",
    "baseFitness": 58,
-   "loadImpact": 38,
-   "intensityTrend": 0.65,
+   "loadImpact": 37,
+   "intensityTrend": 0.63,
    "trainingLoad": 0,
    "rhr": null,
    "corosHrv": null,
@@ -3010,7 +3010,7 @@
   },
   {
    "date": "2026-11-14",
-   "baseFitness": 57,
+   "baseFitness": 56,
    "loadImpact": 32,
    "intensityTrend": 0.56,
    "trainingLoad": 0,
@@ -3021,12 +3021,12 @@
   {
    "date": "2026-11-15",
    "baseFitness": 55,
-   "loadImpact": 28,
-   "intensityTrend": 0.5,
+   "loadImpact": 27,
+   "intensityTrend": 0.49,
    "trainingLoad": 0,
    "rhr": null,
    "corosHrv": null,
-   "status": "Performance"
+   "status": "Decreasing"
   },
   {
    "date": "2026-11-16",
@@ -3060,9 +3060,9 @@
   },
   {
    "date": "2026-11-19",
-   "baseFitness": 52,
+   "baseFitness": 51,
    "loadImpact": 21,
-   "intensityTrend": 0.4,
+   "intensityTrend": 0.41,
    "trainingLoad": 0,
    "rhr": null,
    "corosHrv": null,
@@ -3101,8 +3101,8 @@
   {
    "date": "2026-11-23",
    "baseFitness": 47,
-   "loadImpact": 12,
-   "intensityTrend": 0.25,
+   "loadImpact": 11,
+   "intensityTrend": 0.23,
    "trainingLoad": 0,
    "rhr": null,
    "corosHrv": null,
@@ -3130,9 +3130,9 @@
   },
   {
    "date": "2026-11-26",
-   "baseFitness": 44,
+   "baseFitness": 43,
    "loadImpact": 7,
-   "intensityTrend": 0.15,
+   "intensityTrend": 0.16,
    "trainingLoad": 0,
    "rhr": null,
    "corosHrv": null,
@@ -3140,9 +3140,9 @@
   },
   {
    "date": "2026-11-27",
-   "baseFitness": 43,
+   "baseFitness": 42,
    "loadImpact": 6,
-   "intensityTrend": 0.13,
+   "intensityTrend": 0.14,
    "trainingLoad": 0,
    "rhr": null,
    "corosHrv": null,
@@ -3150,20 +3150,20 @@
   },
   {
    "date": "2026-11-28",
-   "baseFitness": 43,
+   "baseFitness": 42,
    "loadImpact": 11,
-   "intensityTrend": 0.25,
-   "trainingLoad": 39,
+   "intensityTrend": 0.26,
+   "trainingLoad": 37,
    "rhr": 77,
    "corosHrv": null,
    "status": "Decreasing"
   },
   {
    "date": "2026-11-29",
-   "baseFitness": 43,
+   "baseFitness": 42,
    "loadImpact": 16,
-   "intensityTrend": 0.37,
-   "trainingLoad": 46,
+   "intensityTrend": 0.38,
+   "trainingLoad": 45,
    "rhr": 61,
    "corosHrv": null,
    "status": "Decreasing"
@@ -3181,8 +3181,8 @@
   {
    "date": "2026-12-01",
    "baseFitness": 42,
-   "loadImpact": 18,
-   "intensityTrend": 0.42,
+   "loadImpact": 17,
+   "intensityTrend": 0.4,
    "trainingLoad": 16,
    "rhr": 72,
    "corosHrv": null,
@@ -3213,7 +3213,7 @@
    "baseFitness": 40,
    "loadImpact": 18,
    "intensityTrend": 0.45,
-   "trainingLoad": 35,
+   "trainingLoad": 34,
    "rhr": 81,
    "corosHrv": null,
    "status": "Decreasing"
@@ -3230,9 +3230,9 @@
   },
   {
    "date": "2026-12-06",
-   "baseFitness": 39,
+   "baseFitness": 38,
    "loadImpact": 16,
-   "intensityTrend": 0.41,
+   "intensityTrend": 0.42,
    "trainingLoad": 12,
    "rhr": 66,
    "corosHrv": null,
@@ -3241,18 +3241,28 @@
   {
    "date": "2026-12-07",
    "baseFitness": 38,
-   "loadImpact": 16,
-   "intensityTrend": 0.42,
+   "loadImpact": 15,
+   "intensityTrend": 0.39,
    "trainingLoad": 11,
-   "rhr": 84,
+   "rhr": 82,
    "corosHrv": null,
    "status": "Decreasing"
   },
   {
    "date": "2026-12-08",
    "baseFitness": 37,
-   "loadImpact": 13,
-   "intensityTrend": 0.35,
+   "loadImpact": 16,
+   "intensityTrend": 0.43,
+   "trainingLoad": 23,
+   "rhr": 75,
+   "corosHrv": null,
+   "status": "Decreasing"
+  },
+  {
+   "date": "2026-12-09",
+   "baseFitness": 37,
+   "loadImpact": 14,
+   "intensityTrend": 0.37,
    "trainingLoad": 0,
    "rhr": null,
    "corosHrv": null,
@@ -4172,6 +4182,16 @@
  ],
  "activities": [
   {
+   "labelId": "482320689194369424",
+   "date": "2026-12-08",
+   "name": "Indoor Run",
+   "sportType": 101,
+   "km": 2.42,
+   "sec": 1267,
+   "avgHr": 133,
+   "trainingLoad": 23
+  },
+  {
    "labelId": "482297038956953803",
    "date": "2026-12-07",
    "name": "Indoor Run",
@@ -4209,7 +4229,7 @@
    "km": 3.22,
    "sec": 1641,
    "avgHr": 135,
-   "trainingLoad": 35
+   "trainingLoad": 34
   },
   {
    "labelId": "482205587027820843",
@@ -4249,7 +4269,7 @@
    "km": 3.48,
    "sec": 1801,
    "avgHr": 141,
-   "trainingLoad": 46
+   "trainingLoad": 45
   },
   {
    "labelId": "482079653213798401",
@@ -4259,7 +4279,7 @@
    "km": 2.88,
    "sec": 1489,
    "avgHr": 141,
-   "trainingLoad": 39
+   "trainingLoad": 37
   },
   {
    "labelId": "481832158422401424",
@@ -4309,7 +4329,7 @@
    "km": 0.96,
    "sec": 608,
    "avgHr": 133,
-   "trainingLoad": 36
+   "trainingLoad": 35
   },
   {
    "labelId": "481593939132973363",
@@ -4329,7 +4349,7 @@
    "km": 1.2,
    "sec": 521,
    "avgHr": 151,
-   "trainingLoad": 29
+   "trainingLoad": 28
   },
   {
    "labelId": "481566892381733263",
@@ -4429,7 +4449,7 @@
    "km": 1.77,
    "sec": 754,
    "avgHr": 148,
-   "trainingLoad": 36
+   "trainingLoad": 35
   },
   {
    "labelId": "481432406755147876",
@@ -4479,7 +4499,7 @@
    "km": 5.74,
    "sec": 2620,
    "avgHr": 149,
-   "trainingLoad": 111
+   "trainingLoad": 109
   },
   {
    "labelId": "481296534927867905",
@@ -4499,7 +4519,7 @@
    "km": 6.86,
    "sec": 2977,
    "avgHr": 147,
-   "trainingLoad": 99
+   "trainingLoad": 98
   },
   {
    "labelId": "481254197013020674",
@@ -4649,7 +4669,7 @@
    "km": 7.13,
    "sec": 2969,
    "avgHr": 156,
-   "trainingLoad": 148
+   "trainingLoad": 147
   },
   {
    "labelId": "480687103758336100",
@@ -4659,7 +4679,7 @@
    "km": 8.63,
    "sec": 4078,
    "avgHr": 153,
-   "trainingLoad": 187
+   "trainingLoad": 186
   },
   {
    "labelId": "480827363163144194",
@@ -4679,7 +4699,7 @@
    "km": 9.66,
    "sec": 4856,
    "avgHr": 143,
-   "trainingLoad": 135
+   "trainingLoad": 132
   },
   {
    "labelId": "480827369337159683",
@@ -4689,7 +4709,7 @@
    "km": 9.66,
    "sec": 5414,
    "avgHr": 142,
-   "trainingLoad": null
+   "trainingLoad": 0
   },
   {
    "labelId": "480625461053915440",
@@ -4699,7 +4719,7 @@
    "km": 5.1,
    "sec": 2038,
    "avgHr": 174,
-   "trainingLoad": 186
+   "trainingLoad": 184
   },
   {
    "labelId": "480827371753078786",
@@ -4709,7 +4729,7 @@
    "km": 5.1,
    "sec": 2037,
    "avgHr": 173,
-   "trainingLoad": null
+   "trainingLoad": 0
   },
   {
    "labelId": "480569562589331656",
@@ -4739,7 +4759,7 @@
    "km": 4.14,
    "sec": 1906,
    "avgHr": 151,
-   "trainingLoad": 80
+   "trainingLoad": 79
   },
   {
    "labelId": "480827380082966728",
@@ -4749,7 +4769,7 @@
    "km": 4.14,
    "sec": 1939,
    "avgHr": 150,
-   "trainingLoad": null
+   "trainingLoad": 0
   },
   {
    "labelId": "480522732413419524",
@@ -4789,7 +4809,7 @@
    "km": 8.08,
    "sec": 3782,
    "avgHr": 150,
-   "trainingLoad": 150
+   "trainingLoad": 146
   },
   {
    "labelId": "480487574884876288",
@@ -4809,7 +4829,7 @@
    "km": 5.53,
    "sec": 2402,
    "avgHr": 149,
-   "trainingLoad": 90
+   "trainingLoad": 87
   },
   {
    "labelId": "480429942868312467",
@@ -4829,7 +4849,7 @@
    "km": 3.21,
    "sec": 1267,
    "avgHr": 156,
-   "trainingLoad": 80
+   "trainingLoad": 76
   },
   {
    "labelId": "480429386661658832",
@@ -4849,7 +4869,7 @@
    "km": 4.04,
    "sec": 1761,
    "avgHr": 147,
-   "trainingLoad": 96
+   "trainingLoad": 93
   },
   {
    "labelId": "480336817506255048",
@@ -4859,7 +4879,7 @@
    "km": 4.84,
    "sec": 2391,
    "avgHr": 143,
-   "trainingLoad": 69
+   "trainingLoad": 66
   },
   {
    "labelId": "480315818599547082",
@@ -4869,7 +4889,7 @@
    "km": 5.08,
    "sec": 2119,
    "avgHr": 158,
-   "trainingLoad": 111
+   "trainingLoad": 108
   },
   {
    "labelId": "480292400296656900",
@@ -4879,7 +4899,7 @@
    "km": 4.11,
    "sec": 1857,
    "avgHr": 148,
-   "trainingLoad": 128
+   "trainingLoad": 124
   },
   {
    "labelId": "480300168007155812",
@@ -4899,7 +4919,7 @@
    "km": 2.64,
    "sec": 986,
    "avgHr": 143,
-   "trainingLoad": 56
+   "trainingLoad": 54
   },
   {
    "labelId": "480300168544026827",
@@ -4919,7 +4939,7 @@
    "km": 2.79,
    "sec": 1346,
    "avgHr": 146,
-   "trainingLoad": 44
+   "trainingLoad": 42
   },
   {
    "labelId": "480300167210237953",
@@ -4929,7 +4949,7 @@
    "km": 3.7,
    "sec": 1456,
    "avgHr": 149,
-   "trainingLoad": 92
+   "trainingLoad": 90
   },
   {
    "labelId": "480300166404931787",
@@ -4949,7 +4969,7 @@
    "km": 2.44,
    "sec": 928,
    "avgHr": 142,
-   "trainingLoad": 55
+   "trainingLoad": 61
   },
   {
    "labelId": "480300166404932190",
@@ -4969,7 +4989,7 @@
    "km": 2.42,
    "sec": 1215,
    "avgHr": 135,
-   "trainingLoad": 25
+   "trainingLoad": 24
   },
   {
    "labelId": "479974427218444490",
@@ -4999,7 +5019,7 @@
    "km": 3.82,
    "sec": 1797,
    "avgHr": 140,
-   "trainingLoad": 46
+   "trainingLoad": 45
   },
   {
    "labelId": "479698225394122853",
@@ -5009,7 +5029,7 @@
    "km": 3.72,
    "sec": 1800,
    "avgHr": 142,
-   "trainingLoad": 51
+   "trainingLoad": 50
   },
   {
    "labelId": "479673774413742082",
@@ -5079,7 +5099,7 @@
    "km": 0.58,
    "sec": 320,
    "avgHr": 144,
-   "trainingLoad": 25
+   "trainingLoad": 24
   },
   {
    "labelId": "479456063320523258",
@@ -5109,7 +5129,7 @@
    "km": 0.52,
    "sec": 267,
    "avgHr": 149,
-   "trainingLoad": 24
+   "trainingLoad": 26
   },
   {
    "labelId": "479386240848789804",
