@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T18:15:08.729Z",
+ "generatedAt": "2026-12-11T09:16:11.836Z",
  "source": "live",
  "athlete": {
   "name": "Bradley",
@@ -3264,19 +3264,29 @@
    "loadImpact": 17,
    "intensityTrend": 0.45,
    "trainingLoad": 24,
-   "rhr": 85,
+   "rhr": 79,
    "corosHrv": null,
    "status": "Decreasing"
   },
   {
    "date": "2026-12-10",
-   "baseFitness": 36,
-   "loadImpact": 15,
-   "intensityTrend": 0.41,
+   "baseFitness": 38,
+   "loadImpact": 22,
+   "intensityTrend": 0.56,
+   "trainingLoad": 47,
+   "rhr": 69,
+   "corosHrv": null,
+   "status": "Performance"
+  },
+  {
+   "date": "2026-12-11",
+   "baseFitness": 37,
+   "loadImpact": 19,
+   "intensityTrend": 0.51,
    "trainingLoad": 0,
    "rhr": null,
    "corosHrv": null,
-   "status": "Decreasing"
+   "status": "Performance"
   }
  ],
  "oura": [
@@ -4191,6 +4201,16 @@
   }
  ],
  "activities": [
+  {
+   "labelId": "482367898942210550",
+   "date": "2026-12-10",
+   "name": "1.5 mi easy + strides",
+   "sportType": 100,
+   "km": 3.16,
+   "sec": 1728,
+   "avgHr": 135,
+   "trainingLoad": 47
+  },
   {
    "labelId": "482343507822936263",
    "date": "2026-12-09",
