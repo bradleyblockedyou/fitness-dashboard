@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T18:16:50.357Z",
+ "generatedAt": "2026-12-13T07:36:52.176Z",
  "source": "live",
  "athlete": {
   "name": "Bradley",
@@ -3290,10 +3290,10 @@
   },
   {
    "date": "2026-12-12",
-   "baseFitness": 36,
-   "loadImpact": 19,
-   "intensityTrend": 0.52,
-   "trainingLoad": 0,
+   "baseFitness": 39,
+   "loadImpact": 29,
+   "intensityTrend": 0.74,
+   "trainingLoad": 72,
    "rhr": 65,
    "corosHrv": 35,
    "status": "Performance"
@@ -4211,6 +4211,16 @@
   }
  ],
  "activities": [
+  {
+   "labelId": "482407781199020032",
+   "date": "2026-12-12",
+   "name": "3 mi easy + strides",
+   "sportType": 101,
+   "km": 5.64,
+   "sec": 2886,
+   "avgHr": 140,
+   "trainingLoad": 72
+  },
   {
    "labelId": "482391757217103873",
    "date": "2026-12-11",
