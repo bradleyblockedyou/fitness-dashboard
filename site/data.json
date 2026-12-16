@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T15:26:03.322Z",
+ "generatedAt": "2026-12-16T08:35:40.724Z",
  "source": "live",
  "athlete": {
   "name": "Bradley",
@@ -3320,13 +3320,23 @@
   },
   {
    "date": "2026-12-15",
+   "baseFitness": 40,
+   "loadImpact": 40,
+   "intensityTrend": 1,
+   "trainingLoad": 57,
+   "rhr": null,
+   "corosHrv": null,
+   "status": "Optimized"
+  },
+  {
+   "date": "2026-12-16",
    "baseFitness": 39,
-   "loadImpact": 31,
-   "intensityTrend": 0.79,
+   "loadImpact": 34,
+   "intensityTrend": 0.87,
    "trainingLoad": 0,
    "rhr": null,
    "corosHrv": null,
-   "status": "Performance"
+   "status": "Maintaining"
   }
  ],
  "oura": [
@@ -4241,6 +4251,16 @@
   }
  ],
  "activities": [
+  {
+   "labelId": "482482246538788865",
+   "date": "2026-12-15",
+   "name": "Threshold 2 x 10 min (treadmill)",
+   "sportType": 101,
+   "km": 3.55,
+   "sec": 1712,
+   "avgHr": 143,
+   "trainingLoad": 57
+  },
   {
    "labelId": "482459795670990849",
    "date": "2026-12-14",
