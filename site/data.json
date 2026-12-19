@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T00:30:31.179Z",
+ "generatedAt": "2026-12-19T09:15:25.039Z",
  "source": "live",
  "athlete": {
   "name": "Bradley",
@@ -3350,13 +3350,23 @@
   },
   {
    "date": "2026-12-18",
-   "baseFitness": 39,
-   "loadImpact": 34,
-   "intensityTrend": 0.87,
+   "baseFitness": 42,
+   "loadImpact": 51,
+   "intensityTrend": 1.21,
+   "trainingLoad": 121,
+   "rhr": 70,
+   "corosHrv": null,
+   "status": "Optimized"
+  },
+  {
+   "date": "2026-12-19",
+   "baseFitness": 41,
+   "loadImpact": 44,
+   "intensityTrend": 1.07,
    "trainingLoad": 0,
    "rhr": null,
    "corosHrv": null,
-   "status": "Maintaining"
+   "status": "Optimized"
   }
  ],
  "oura": [
@@ -4271,6 +4281,16 @@
   }
  ],
  "activities": [
+  {
+   "labelId": "482551613479747584",
+   "date": "2026-12-18",
+   "name": "40 min with 8x200 (time based)",
+   "sportType": 101,
+   "km": 5.34,
+   "sec": 2400,
+   "avgHr": 155,
+   "trainingLoad": 121
+  },
   {
    "labelId": "482518643435929804",
    "date": "2026-12-17",
